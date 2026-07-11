@@ -1,0 +1,10 @@
+# Artefactos de compilación de Arduino IDE / PlatformIO
+build/
+.pio/
+*.hex
+*.elf
+*.o
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
