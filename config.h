@@ -78,7 +78,16 @@
 // de monitoreo antes de compilar (valor de ejemplo, no real).
 
 #define SERVER_IP "192.0.2.1"
-#define SERVER_PORT 80
+#define SERVER_PORT 8080
+
+// ============================================
+// AUTENTICACION API
+// ============================================
+// Genera un token desde Dashboard > Tokens y reemplaza este valor.
+// El token se muestra una sola vez al crearlo; guardalo antes de cerrar.
+// No subas el token real a ningun repositorio publico.
+
+#define API_TOKEN "your-bearer-token-here"
 
 
 // ============================================
