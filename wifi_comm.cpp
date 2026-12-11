@@ -176,9 +176,12 @@ String postData = "msg=" + msg;
 
 bool sendHTTPPost(const String& data) {
   // Construir petición HTTP POST completa
-  String httpRequest = "POST /crud/dashboard/api/ingesta.php HTTP/1.1\r\n";
+  String httpRequest = "POST /dashboard/api/ingesta.php HTTP/1.1\r\n";
   httpRequest += "Host: ";
   httpRequest += SERVER_IP;
+  httpRequest += "\r\n";
+  httpRequest += "Authorization: Bearer ";
+  httpRequest += API_TOKEN;
   httpRequest += "\r\n";
   httpRequest += "Content-Type: application/x-www-form-urlencoded\r\n";
   httpRequest += "Content-Length: ";
