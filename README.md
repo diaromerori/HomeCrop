@@ -36,6 +36,11 @@ This project is licensed under the **GNU General Public License v3.0**
      `192.0.2.1`, an address reserved for documentation and never
      routable) with the IP or hostname of your own monitoring
      server.
+   - In `config.h`, set `SERVER_PORT` (8080 for the Docker dashboard) and
+     replace `API_TOKEN` with a token created in the dashboard under
+     **Dashboard > Tokens**. The token is shown only once when created.
+     The firmware sends it as `Authorization: Bearer <token>` to
+     `/dashboard/api/ingesta.php`.
    - **These values are specific to your local network — do not
      commit your real credentials back to this repository.**
 3. Open `HomeCrop.ino` in the Arduino IDE (or PlatformIO) targeting
